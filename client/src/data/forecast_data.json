@@ -1,0 +1,688 @@
+{
+  "historical": {
+    "Direct": [
+      {
+        "month": "2021-01",
+        "sales": 514.9
+      },
+      {
+        "month": "2021-02",
+        "sales": 503.85
+      },
+      {
+        "month": "2021-03",
+        "sales": 535.43
+      },
+      {
+        "month": "2021-04",
+        "sales": 569.69
+      },
+      {
+        "month": "2021-05",
+        "sales": 524.98
+      },
+      {
+        "month": "2021-06",
+        "sales": 532.98
+      },
+      {
+        "month": "2021-07",
+        "sales": 595.38
+      },
+      {
+        "month": "2021-08",
+        "sales": 579.02
+      },
+      {
+        "month": "2021-09",
+        "sales": 549.92
+      },
+      {
+        "month": "2021-10",
+        "sales": 588.28
+      },
+      {
+        "month": "2021-11",
+        "sales": 566.1
+      },
+      {
+        "month": "2021-12",
+        "sales": 574.03
+      },
+      {
+        "month": "2022-01",
+        "sales": 603.26
+      },
+      {
+        "month": "2022-02",
+        "sales": 546.6
+      },
+      {
+        "month": "2022-03",
+        "sales": 560.25
+      },
+      {
+        "month": "2022-04",
+        "sales": 603.13
+      },
+      {
+        "month": "2022-05",
+        "sales": 597.62
+      },
+      {
+        "month": "2022-06",
+        "sales": 645.43
+      },
+      {
+        "month": "2022-07",
+        "sales": 616.76
+      },
+      {
+        "month": "2022-08",
+        "sales": 609.63
+      },
+      {
+        "month": "2022-09",
+        "sales": 703.97
+      },
+      {
+        "month": "2022-10",
+        "sales": 661.23
+      },
+      {
+        "month": "2022-11",
+        "sales": 678.03
+      },
+      {
+        "month": "2022-12",
+        "sales": 641.26
+      },
+      {
+        "month": "2023-01",
+        "sales": 675.67
+      },
+      {
+        "month": "2023-02",
+        "sales": 703.33
+      },
+      {
+        "month": "2023-03",
+        "sales": 673.47
+      },
+      {
+        "month": "2023-04",
+        "sales": 727.27
+      },
+      {
+        "month": "2023-05",
+        "sales": 705.98
+      },
+      {
+        "month": "2023-06",
+        "sales": 723.25
+      },
+      {
+        "month": "2023-07",
+        "sales": 721.95
+      },
+      {
+        "month": "2023-08",
+        "sales": 803.57
+      },
+      {
+        "month": "2023-09",
+        "sales": 755.6
+      },
+      {
+        "month": "2023-10",
+        "sales": 732.27
+      },
+      {
+        "month": "2023-11",
+        "sales": 796.68
+      },
+      {
+        "month": "2023-12",
+        "sales": 743.37
+      }
+    ],
+    "Retail": [
+      {
+        "month": "2021-01",
+        "sales": 304.18
+      },
+      {
+        "month": "2021-02",
+        "sales": 265.81
+      },
+      {
+        "month": "2021-03",
+        "sales": 283.44
+      },
+      {
+        "month": "2021-04",
+        "sales": 318.94
+      },
+      {
+        "month": "2021-05",
+        "sales": 334.77
+      },
+      {
+        "month": "2021-06",
+        "sales": 328.43
+      },
+      {
+        "month": "2021-07",
+        "sales": 327.69
+      },
+      {
+        "month": "2021-08",
+        "sales": 328.98
+      },
+      {
+        "month": "2021-09",
+        "sales": 310.43
+      },
+      {
+        "month": "2021-10",
+        "sales": 330.6
+      },
+      {
+        "month": "2021-11",
+        "sales": 340.79
+      },
+      {
+        "month": "2021-12",
+        "sales": 376.14
+      },
+      {
+        "month": "2022-01",
+        "sales": 366.87
+      },
+      {
+        "month": "2022-02",
+        "sales": 329.74
+      },
+      {
+        "month": "2022-03",
+        "sales": 376.48
+      },
+      {
+        "month": "2022-04",
+        "sales": 367.3
+      },
+      {
+        "month": "2022-05",
+        "sales": 366.46
+      },
+      {
+        "month": "2022-06",
+        "sales": 397.23
+      },
+      {
+        "month": "2022-07",
+        "sales": 410.62
+      },
+      {
+        "month": "2022-08",
+        "sales": 413.63
+      },
+      {
+        "month": "2022-09",
+        "sales": 383.22
+      },
+      {
+        "month": "2022-10",
+        "sales": 398.82
+      },
+      {
+        "month": "2022-11",
+        "sales": 416.63
+      },
+      {
+        "month": "2022-12",
+        "sales": 434.51
+      },
+      {
+        "month": "2023-01",
+        "sales": 410.42
+      },
+      {
+        "month": "2023-02",
+        "sales": 421.29
+      },
+      {
+        "month": "2023-03",
+        "sales": 407.87
+      },
+      {
+        "month": "2023-04",
+        "sales": 411.08
+      },
+      {
+        "month": "2023-05",
+        "sales": 456.25
+      },
+      {
+        "month": "2023-06",
+        "sales": 472.12
+      },
+      {
+        "month": "2023-07",
+        "sales": 448.56
+      },
+      {
+        "month": "2023-08",
+        "sales": 475.07
+      },
+      {
+        "month": "2023-09",
+        "sales": 467.23
+      },
+      {
+        "month": "2023-10",
+        "sales": 452.1
+      },
+      {
+        "month": "2023-11",
+        "sales": 477.23
+      },
+      {
+        "month": "2023-12",
+        "sales": 505.76
+      }
+    ],
+    "Online": [
+      {
+        "month": "2021-01",
+        "sales": 149.1
+      },
+      {
+        "month": "2021-02",
+        "sales": 201.12
+      },
+      {
+        "month": "2021-03",
+        "sales": 108.51
+      },
+      {
+        "month": "2021-04",
+        "sales": 206.55
+      },
+      {
+        "month": "2021-05",
+        "sales": 200.18
+      },
+      {
+        "month": "2021-06",
+        "sales": 202.52
+      },
+      {
+        "month": "2021-07",
+        "sales": 224.29
+      },
+      {
+        "month": "2021-08",
+        "sales": 184.31
+      },
+      {
+        "month": "2021-09",
+        "sales": 240.51
+      },
+      {
+        "month": "2021-10",
+        "sales": 266.93
+      },
+      {
+        "month": "2021-11",
+        "sales": 306.95
+      },
+      {
+        "month": "2021-12",
+        "sales": 269.04
+      },
+      {
+        "month": "2022-01",
+        "sales": 273.79
+      },
+      {
+        "month": "2022-02",
+        "sales": 293.46
+      },
+      {
+        "month": "2022-03",
+        "sales": 340.89
+      },
+      {
+        "month": "2022-04",
+        "sales": 338.22
+      },
+      {
+        "month": "2022-05",
+        "sales": 328.76
+      },
+      {
+        "month": "2022-06",
+        "sales": 366.83
+      },
+      {
+        "month": "2022-07",
+        "sales": 368.43
+      },
+      {
+        "month": "2022-08",
+        "sales": 402.22
+      },
+      {
+        "month": "2022-09",
+        "sales": 372.45
+      },
+      {
+        "month": "2022-10",
+        "sales": 393.81
+      },
+      {
+        "month": "2022-11",
+        "sales": 404.2
+      },
+      {
+        "month": "2022-12",
+        "sales": 389.41
+      },
+      {
+        "month": "2023-01",
+        "sales": 445.4
+      },
+      {
+        "month": "2023-02",
+        "sales": 456.53
+      },
+      {
+        "month": "2023-03",
+        "sales": 462.13
+      },
+      {
+        "month": "2023-04",
+        "sales": 468.14
+      },
+      {
+        "month": "2023-05",
+        "sales": 450.62
+      },
+      {
+        "month": "2023-06",
+        "sales": 487.48
+      },
+      {
+        "month": "2023-07",
+        "sales": 501.43
+      },
+      {
+        "month": "2023-08",
+        "sales": 501.94
+      },
+      {
+        "month": "2023-09",
+        "sales": 529.97
+      },
+      {
+        "month": "2023-10",
+        "sales": 556.1
+      },
+      {
+        "month": "2023-11",
+        "sales": 605.15
+      },
+      {
+        "month": "2023-12",
+        "sales": 574.36
+      }
+    ]
+  },
+  "forecast": {
+    "Direct": [
+      {
+        "month": "2024-01",
+        "LightGBM": 678.81,
+        "LinearRegression": 763.86,
+        "upper": 746.3,
+        "lower": 611.32
+      },
+      {
+        "month": "2024-02",
+        "LightGBM": 678.81,
+        "LinearRegression": 776.01,
+        "upper": 746.3,
+        "lower": 611.32
+      },
+      {
+        "month": "2024-03",
+        "LightGBM": 678.81,
+        "LinearRegression": 777.08,
+        "upper": 746.3,
+        "lower": 611.32
+      },
+      {
+        "month": "2024-04",
+        "LightGBM": 678.81,
+        "LinearRegression": 788.13,
+        "upper": 746.3,
+        "lower": 611.32
+      },
+      {
+        "month": "2024-05",
+        "LightGBM": 703.92,
+        "LinearRegression": 789.09,
+        "upper": 771.41,
+        "lower": 636.43
+      },
+      {
+        "month": "2024-06",
+        "LightGBM": 703.92,
+        "LinearRegression": 796.9,
+        "upper": 771.41,
+        "lower": 636.43
+      }
+    ],
+    "Online": [
+      {
+        "month": "2024-01",
+        "LightGBM": 556.16,
+        "LinearRegression": 576.99,
+        "upper": 645.34,
+        "lower": 466.98
+      },
+      {
+        "month": "2024-02",
+        "LightGBM": 591.37,
+        "LinearRegression": 592.16,
+        "upper": 680.55,
+        "lower": 502.19
+      },
+      {
+        "month": "2024-03",
+        "LightGBM": 540.45,
+        "LinearRegression": 594.14,
+        "upper": 629.63,
+        "lower": 451.27
+      },
+      {
+        "month": "2024-04",
+        "LightGBM": 536.59,
+        "LinearRegression": 600.08,
+        "upper": 625.77,
+        "lower": 447.41
+      },
+      {
+        "month": "2024-05",
+        "LightGBM": 580.53,
+        "LinearRegression": 607.18,
+        "upper": 669.71,
+        "lower": 491.35
+      },
+      {
+        "month": "2024-06",
+        "LightGBM": 582.24,
+        "LinearRegression": 617.16,
+        "upper": 671.42,
+        "lower": 493.06
+      }
+    ],
+    "Retail": [
+      {
+        "month": "2024-01",
+        "LightGBM": 513.13,
+        "LinearRegression": 499.82,
+        "upper": 596.27,
+        "lower": 429.99
+      },
+      {
+        "month": "2024-02",
+        "LightGBM": 503.52,
+        "LinearRegression": 507.0,
+        "upper": 586.66,
+        "lower": 420.38
+      },
+      {
+        "month": "2024-03",
+        "LightGBM": 513.13,
+        "LinearRegression": 517.64,
+        "upper": 596.27,
+        "lower": 429.99
+      },
+      {
+        "month": "2024-04",
+        "LightGBM": 513.13,
+        "LinearRegression": 525.53,
+        "upper": 596.27,
+        "lower": 429.99
+      },
+      {
+        "month": "2024-05",
+        "LightGBM": 528.63,
+        "LinearRegression": 531.77,
+        "upper": 611.77,
+        "lower": 445.49
+      },
+      {
+        "month": "2024-06",
+        "LightGBM": 528.63,
+        "LinearRegression": 538.42,
+        "upper": 611.77,
+        "lower": 445.49
+      }
+    ]
+  },
+  "kpis": {
+    "Direct": {
+      "last_actual": 743.37,
+      "forecast_end": 703.92,
+      "growth_rate": 1.05,
+      "total_36mo": 22864.14,
+      "forecast_6mo_total": 4123.07,
+      "conf_band": 67.49
+    },
+    "Retail": {
+      "last_actual": 505.76,
+      "forecast_end": 528.63,
+      "growth_rate": 1.46,
+      "total_36mo": 13916.69,
+      "forecast_6mo_total": 3100.18,
+      "conf_band": 83.14
+    },
+    "Online": {
+      "last_actual": 574.36,
+      "forecast_end": 582.24,
+      "growth_rate": 3.93,
+      "total_36mo": 12871.73,
+      "forecast_6mo_total": 3387.34,
+      "conf_band": 89.18
+    }
+  },
+  "cv_results": [
+    {
+      "Channel": "Direct",
+      "Model": "LightGBM",
+      "MAE": 154.77,
+      "RMSE": 168.09,
+      "MAPE": 22.37
+    },
+    {
+      "Channel": "Direct",
+      "Model": "LinearRegression",
+      "MAE": 32.19,
+      "RMSE": 42.86,
+      "MAPE": 4.47
+    },
+    {
+      "Channel": "Retail",
+      "Model": "LightGBM",
+      "MAE": 64.71,
+      "RMSE": 97.2,
+      "MAPE": 15.13
+    },
+    {
+      "Channel": "Retail",
+      "Model": "LinearRegression",
+      "MAE": 17.98,
+      "RMSE": 22.46,
+      "MAPE": 4.25
+    },
+    {
+      "Channel": "Online",
+      "Model": "LightGBM",
+      "MAE": 74.54,
+      "RMSE": 89.19,
+      "MAPE": 15.49
+    },
+    {
+      "Channel": "Online",
+      "Model": "LinearRegression",
+      "MAE": 30.31,
+      "RMSE": 36.58,
+      "MAPE": 6.2
+    }
+  ],
+  "feature_importance": [
+    {
+      "Feature": "month",
+      "Importance": 67
+    },
+    {
+      "Feature": "lag6",
+      "Importance": 59
+    },
+    {
+      "Feature": "lag3",
+      "Importance": 33
+    },
+    {
+      "Feature": "rolling_mean_lag3_window_size6",
+      "Importance": 29
+    },
+    {
+      "Feature": "lag1",
+      "Importance": 27
+    },
+    {
+      "Feature": "rolling_mean_lag1_window_size3",
+      "Importance": 13
+    }
+  ],
+  "metadata": {
+    "channels": [
+      "Direct",
+      "Retail",
+      "Online"
+    ],
+    "hist_start": "2021-01",
+    "hist_end": "2023-12",
+    "forecast_start": "2024-01",
+    "forecast_end": "2024-06",
+    "horizon": 6,
+    "models": [
+      "LightGBM",
+      "LinearRegression"
+    ]
+  }
+}

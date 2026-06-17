@@ -1,0 +1,4640 @@
+{
+  "elasticity": [
+    {
+      "sku_id": "SKU001",
+      "sku_name": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "current_avg_price": 80.98,
+      "cogs_per_unit": 28.0,
+      "avg_monthly_units": 178.1,
+      "avg_monthly_revenue": 14342.59,
+      "avg_monthly_profit": 9354.7,
+      "elasticity": -1.512,
+      "r2": 0.621,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 56.69,
+      "profit_optimal_price": 82.69,
+      "rev_opt_monthly_revenue": 17290.45,
+      "rev_opt_monthly_profit": 8750.45,
+      "profit_opt_monthly_revenue": 14222.68,
+      "profit_opt_monthly_profit": 9406.68,
+      "revenue_lift_pct": 20.6,
+      "profit_lift_pct": 0.6
+    },
+    {
+      "sku_id": "SKU002",
+      "sku_name": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "current_avg_price": 46.34,
+      "cogs_per_unit": 14.0,
+      "avg_monthly_units": 216.3,
+      "avg_monthly_revenue": 9932.31,
+      "avg_monthly_profit": 6903.64,
+      "elasticity": -2.07,
+      "r2": 0.579,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 32.44,
+      "profit_optimal_price": 32.44,
+      "rev_opt_monthly_revenue": 14662.88,
+      "rev_opt_monthly_profit": 8334.88,
+      "profit_opt_monthly_revenue": 14662.88,
+      "profit_opt_monthly_profit": 8334.88,
+      "revenue_lift_pct": 47.6,
+      "profit_lift_pct": 20.7
+    },
+    {
+      "sku_id": "SKU003",
+      "sku_name": "Laptop Stand Aluminum",
+      "category": "Electronics",
+      "current_avg_price": 40.8,
+      "cogs_per_unit": 12.0,
+      "avg_monthly_units": 190.0,
+      "avg_monthly_revenue": 7701.38,
+      "avg_monthly_profit": 5421.05,
+      "elasticity": -1.898,
+      "r2": 0.547,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 28.56,
+      "profit_optimal_price": 28.56,
+      "rev_opt_monthly_revenue": 10652.88,
+      "rev_opt_monthly_profit": 6176.88,
+      "profit_opt_monthly_revenue": 10652.88,
+      "profit_opt_monthly_profit": 6176.88,
+      "revenue_lift_pct": 38.3,
+      "profit_lift_pct": 13.9
+    },
+    {
+      "sku_id": "SKU004",
+      "sku_name": "Mechanical Keyboard TKL",
+      "category": "Electronics",
+      "current_avg_price": 133.23,
+      "cogs_per_unit": 52.0,
+      "avg_monthly_units": 93.5,
+      "avg_monthly_revenue": 12432.95,
+      "avg_monthly_profit": 7569.51,
+      "elasticity": -1.016,
+      "r2": 0.169,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 104.0,
+      "profit_optimal_price": 199.85,
+      "rev_opt_monthly_revenue": 12480.0,
+      "rev_opt_monthly_profit": 6240.0,
+      "profit_opt_monthly_revenue": 12190.85,
+      "profit_opt_monthly_profit": 9018.85,
+      "revenue_lift_pct": 0.4,
+      "profit_lift_pct": 19.1
+    },
+    {
+      "sku_id": "SKU005",
+      "sku_name": "Webcam 1080p HD",
+      "category": "Electronics",
+      "current_avg_price": 60.59,
+      "cogs_per_unit": 18.0,
+      "avg_monthly_units": 159.0,
+      "avg_monthly_revenue": 9518.41,
+      "avg_monthly_profit": 6656.41,
+      "elasticity": -2.297,
+      "r2": 0.676,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 42.41,
+      "profit_optimal_price": 42.41,
+      "rev_opt_monthly_revenue": 15267.6,
+      "rev_opt_monthly_profit": 8787.6,
+      "profit_opt_monthly_revenue": 15267.6,
+      "profit_opt_monthly_profit": 8787.6,
+      "revenue_lift_pct": 60.4,
+      "profit_lift_pct": 32.0
+    },
+    {
+      "sku_id": "SKU006",
+      "sku_name": "Running Shoes M",
+      "category": "Apparel",
+      "current_avg_price": 90.93,
+      "cogs_per_unit": 31.0,
+      "avg_monthly_units": 130.2,
+      "avg_monthly_revenue": 11701.25,
+      "avg_monthly_profit": 7664.36,
+      "elasticity": -3.039,
+      "r2": 0.747,
+      "classification": "Highly Elastic",
+      "classification_note": "Lower price to drive volume & revenue",
+      "rev_optimal_price": 63.65,
+      "profit_optimal_price": 63.65,
+      "rev_opt_monthly_revenue": 24505.25,
+      "rev_opt_monthly_profit": 12570.25,
+      "profit_opt_monthly_revenue": 24505.25,
+      "profit_opt_monthly_profit": 12570.25,
+      "revenue_lift_pct": 109.4,
+      "profit_lift_pct": 64.0
+    },
+    {
+      "sku_id": "SKU007",
+      "sku_name": "Yoga Pants W",
+      "category": "Apparel",
+      "current_avg_price": 55.76,
+      "cogs_per_unit": 16.0,
+      "avg_monthly_units": 213.1,
+      "avg_monthly_revenue": 11720.98,
+      "avg_monthly_profit": 8312.09,
+      "elasticity": -3.119,
+      "r2": 0.825,
+      "classification": "Highly Elastic",
+      "classification_note": "Lower price to drive volume & revenue",
+      "rev_optimal_price": 39.03,
+      "profit_optimal_price": 39.03,
+      "rev_opt_monthly_revenue": 25291.44,
+      "rev_opt_monthly_profit": 14923.44,
+      "profit_opt_monthly_revenue": 25291.44,
+      "profit_opt_monthly_profit": 14923.44,
+      "revenue_lift_pct": 115.8,
+      "profit_lift_pct": 79.5
+    },
+    {
+      "sku_id": "SKU008",
+      "sku_name": "Puffer Jacket M",
+      "category": "Apparel",
+      "current_avg_price": 153.54,
+      "cogs_per_unit": 58.0,
+      "avg_monthly_units": 73.1,
+      "avg_monthly_revenue": 11193.44,
+      "avg_monthly_profit": 6953.0,
+      "elasticity": -1.191,
+      "r2": 0.331,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 116.0,
+      "profit_optimal_price": 230.31,
+      "rev_opt_monthly_revenue": 11832.0,
+      "rev_opt_monthly_profit": 5916.0,
+      "profit_opt_monthly_revenue": 10363.95,
+      "profit_opt_monthly_profit": 7753.95,
+      "revenue_lift_pct": 5.7,
+      "profit_lift_pct": 11.5
+    },
+    {
+      "sku_id": "SKU009",
+      "sku_name": "Cotton Crew Tee 3-Pack",
+      "category": "Apparel",
+      "current_avg_price": 35.92,
+      "cogs_per_unit": 9.0,
+      "avg_monthly_units": 259.4,
+      "avg_monthly_revenue": 9250.82,
+      "avg_monthly_profit": 6915.82,
+      "elasticity": -3.449,
+      "r2": 0.756,
+      "classification": "Highly Elastic",
+      "classification_note": "Lower price to drive volume & revenue",
+      "rev_optimal_price": 25.14,
+      "profit_optimal_price": 25.14,
+      "rev_opt_monthly_revenue": 22299.18,
+      "rev_opt_monthly_profit": 14316.18,
+      "profit_opt_monthly_revenue": 22299.18,
+      "profit_opt_monthly_profit": 14316.18,
+      "revenue_lift_pct": 141.1,
+      "profit_lift_pct": 107.0
+    },
+    {
+      "sku_id": "SKU010",
+      "sku_name": "Denim Jeans Slim",
+      "category": "Apparel",
+      "current_avg_price": 70.82,
+      "cogs_per_unit": 24.0,
+      "avg_monthly_units": 157.4,
+      "avg_monthly_revenue": 11020.85,
+      "avg_monthly_profit": 7243.52,
+      "elasticity": -2.457,
+      "r2": 0.669,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 49.58,
+      "profit_optimal_price": 49.58,
+      "rev_opt_monthly_revenue": 18741.24,
+      "rev_opt_monthly_profit": 9669.24,
+      "profit_opt_monthly_revenue": 18741.24,
+      "profit_opt_monthly_profit": 9669.24,
+      "revenue_lift_pct": 70.1,
+      "profit_lift_pct": 33.5
+    },
+    {
+      "sku_id": "SKU011",
+      "sku_name": "Protein Powder 5lb",
+      "category": "Health",
+      "current_avg_price": 51.54,
+      "cogs_per_unit": 17.0,
+      "avg_monthly_units": 236.9,
+      "avg_monthly_revenue": 12190.56,
+      "avg_monthly_profit": 8163.45,
+      "elasticity": -0.75,
+      "r2": 0.104,
+      "classification": "Inelastic",
+      "classification_note": "Raise price \u2014 demand holds, revenue rises",
+      "rev_optimal_price": 77.31,
+      "profit_optimal_price": 77.31,
+      "rev_opt_monthly_revenue": 13451.94,
+      "rev_opt_monthly_profit": 10493.94,
+      "profit_opt_monthly_revenue": 13451.94,
+      "profit_opt_monthly_profit": 10493.94,
+      "revenue_lift_pct": 10.3,
+      "profit_lift_pct": 28.5
+    },
+    {
+      "sku_id": "SKU012",
+      "sku_name": "Vitamin D3 Gummies",
+      "category": "Health",
+      "current_avg_price": 20.46,
+      "cogs_per_unit": 5.0,
+      "avg_monthly_units": 310.4,
+      "avg_monthly_revenue": 6334.12,
+      "avg_monthly_profit": 4782.32,
+      "elasticity": -1.272,
+      "r2": 0.256,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 14.32,
+      "profit_optimal_price": 23.38,
+      "rev_opt_monthly_revenue": 6988.16,
+      "rev_opt_monthly_profit": 4548.16,
+      "profit_opt_monthly_revenue": 6102.18,
+      "profit_opt_monthly_profit": 4797.18,
+      "revenue_lift_pct": 10.3,
+      "profit_lift_pct": 0.3
+    },
+    {
+      "sku_id": "SKU013",
+      "sku_name": "Resistance Bands Set",
+      "category": "Health",
+      "current_avg_price": 25.6,
+      "cogs_per_unit": 6.0,
+      "avg_monthly_units": 251.8,
+      "avg_monthly_revenue": 6397.14,
+      "avg_monthly_profit": 4886.64,
+      "elasticity": -2.06,
+      "r2": 0.514,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 17.92,
+      "profit_optimal_price": 17.92,
+      "rev_opt_monthly_revenue": 9408.0,
+      "rev_opt_monthly_profit": 6258.0,
+      "profit_opt_monthly_revenue": 9408.0,
+      "profit_opt_monthly_profit": 6258.0,
+      "revenue_lift_pct": 47.1,
+      "profit_lift_pct": 28.1
+    },
+    {
+      "sku_id": "SKU014",
+      "sku_name": "Foam Roller 36in",
+      "category": "Health",
+      "current_avg_price": 30.69,
+      "cogs_per_unit": 8.0,
+      "avg_monthly_units": 183.4,
+      "avg_monthly_revenue": 5594.87,
+      "avg_monthly_profit": 4127.32,
+      "elasticity": -1.631,
+      "r2": 0.615,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 21.49,
+      "profit_optimal_price": 21.49,
+      "rev_opt_monthly_revenue": 7048.72,
+      "rev_opt_monthly_profit": 4424.72,
+      "profit_opt_monthly_revenue": 7048.72,
+      "profit_opt_monthly_profit": 4424.72,
+      "revenue_lift_pct": 26.0,
+      "profit_lift_pct": 7.2
+    },
+    {
+      "sku_id": "SKU015",
+      "sku_name": "Shaker Bottle 28oz",
+      "category": "Health",
+      "current_avg_price": 15.26,
+      "cogs_per_unit": 3.5,
+      "avg_monthly_units": 322.4,
+      "avg_monthly_revenue": 4865.61,
+      "avg_monthly_profit": 3737.34,
+      "elasticity": -2.895,
+      "r2": 0.678,
+      "classification": "Highly Elastic",
+      "classification_note": "Lower price to drive volume & revenue",
+      "rev_optimal_price": 10.68,
+      "profit_optimal_price": 10.68,
+      "rev_opt_monthly_revenue": 9665.4,
+      "rev_opt_monthly_profit": 6497.9,
+      "profit_opt_monthly_revenue": 9665.4,
+      "profit_opt_monthly_profit": 6497.9,
+      "revenue_lift_pct": 98.6,
+      "profit_lift_pct": 73.9
+    },
+    {
+      "sku_id": "SKU016",
+      "sku_name": "Stainless Water Bottle",
+      "category": "Home",
+      "current_avg_price": 36.27,
+      "cogs_per_unit": 9.0,
+      "avg_monthly_units": 189.9,
+      "avg_monthly_revenue": 6859.67,
+      "avg_monthly_profit": 5150.42,
+      "elasticity": -2.16,
+      "r2": 0.546,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 25.39,
+      "profit_optimal_price": 25.39,
+      "rev_opt_monthly_revenue": 10409.9,
+      "rev_opt_monthly_profit": 6719.9,
+      "profit_opt_monthly_revenue": 10409.9,
+      "profit_opt_monthly_profit": 6719.9,
+      "revenue_lift_pct": 51.8,
+      "profit_lift_pct": 30.5
+    },
+    {
+      "sku_id": "SKU017",
+      "sku_name": "Air Purifier Compact",
+      "category": "Home",
+      "current_avg_price": 90.38,
+      "cogs_per_unit": 34.0,
+      "avg_monthly_units": 108.3,
+      "avg_monthly_revenue": 9729.35,
+      "avg_monthly_profit": 6046.96,
+      "elasticity": -1.215,
+      "r2": 0.372,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 68.0,
+      "profit_optimal_price": 135.58,
+      "rev_opt_monthly_revenue": 10404.0,
+      "rev_opt_monthly_profit": 5202.0,
+      "profit_opt_monthly_revenue": 8948.28,
+      "profit_opt_monthly_profit": 6704.28,
+      "revenue_lift_pct": 6.9,
+      "profit_lift_pct": 10.9
+    },
+    {
+      "sku_id": "SKU018",
+      "sku_name": "Bamboo Cutting Board Set",
+      "category": "Home",
+      "current_avg_price": 40.82,
+      "cogs_per_unit": 11.0,
+      "avg_monthly_units": 165.2,
+      "avg_monthly_revenue": 6713.9,
+      "avg_monthly_profit": 4896.45,
+      "elasticity": -1.585,
+      "r2": 0.414,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 28.58,
+      "profit_optimal_price": 29.82,
+      "rev_opt_monthly_revenue": 8288.2,
+      "rev_opt_monthly_profit": 5098.2,
+      "profit_opt_monthly_revenue": 8081.22,
+      "profit_opt_monthly_profit": 5100.22,
+      "revenue_lift_pct": 23.4,
+      "profit_lift_pct": 4.2
+    },
+    {
+      "sku_id": "SKU019",
+      "sku_name": "Scented Candle 3-Pack",
+      "category": "Home",
+      "current_avg_price": 28.42,
+      "cogs_per_unit": 7.0,
+      "avg_monthly_units": 228.2,
+      "avg_monthly_revenue": 6396.72,
+      "avg_monthly_profit": 4799.17,
+      "elasticity": -3.186,
+      "r2": 0.794,
+      "classification": "Highly Elastic",
+      "classification_note": "Lower price to drive volume & revenue",
+      "rev_optimal_price": 19.9,
+      "profit_optimal_price": 19.9,
+      "rev_opt_monthly_revenue": 14129.0,
+      "rev_opt_monthly_profit": 9159.0,
+      "profit_opt_monthly_revenue": 14129.0,
+      "profit_opt_monthly_profit": 9159.0,
+      "revenue_lift_pct": 120.9,
+      "profit_lift_pct": 90.8
+    },
+    {
+      "sku_id": "SKU020",
+      "sku_name": "Throw Blanket Sherpa",
+      "category": "Home",
+      "current_avg_price": 45.65,
+      "cogs_per_unit": 14.0,
+      "avg_monthly_units": 176.2,
+      "avg_monthly_revenue": 7981.36,
+      "avg_monthly_profit": 5514.64,
+      "elasticity": -2.272,
+      "r2": 0.649,
+      "classification": "Elastic",
+      "classification_note": "Moderate sensitivity \u2014 optimize carefully",
+      "rev_optimal_price": 31.95,
+      "profit_optimal_price": 31.95,
+      "rev_opt_monthly_revenue": 12652.2,
+      "rev_opt_monthly_profit": 7108.2,
+      "profit_opt_monthly_revenue": 12652.2,
+      "profit_opt_monthly_profit": 7108.2,
+      "revenue_lift_pct": 58.5,
+      "profit_lift_pct": 28.9
+    }
+  ],
+  "tradeoff_curve": [
+    {
+      "price_multiplier": 0.6,
+      "price_index": 60.0,
+      "total_revenue": 334105.33,
+      "total_profit": 167058.7
+    },
+    {
+      "price_multiplier": 0.631,
+      "price_index": 63.1,
+      "total_revenue": 312679.15,
+      "total_profit": 163518.3
+    },
+    {
+      "price_multiplier": 0.662,
+      "price_index": 66.2,
+      "total_revenue": 293987.93,
+      "total_profit": 159873.28
+    },
+    {
+      "price_multiplier": 0.692,
+      "price_index": 69.2,
+      "total_revenue": 277567.22,
+      "total_profit": 156227.56
+    },
+    {
+      "price_multiplier": 0.723,
+      "price_index": 72.3,
+      "total_revenue": 263048.55,
+      "total_profit": 152646.92
+    },
+    {
+      "price_multiplier": 0.754,
+      "price_index": 75.4,
+      "total_revenue": 250136.47,
+      "total_profit": 149171.94
+    },
+    {
+      "price_multiplier": 0.785,
+      "price_index": 78.5,
+      "total_revenue": 238591.68,
+      "total_profit": 145826.45
+    },
+    {
+      "price_multiplier": 0.815,
+      "price_index": 81.5,
+      "total_revenue": 228218.61,
+      "total_profit": 142623.11
+    },
+    {
+      "price_multiplier": 0.846,
+      "price_index": 84.6,
+      "total_revenue": 218856.12,
+      "total_profit": 139567.23
+    },
+    {
+      "price_multiplier": 0.877,
+      "price_index": 87.7,
+      "total_revenue": 210370.35,
+      "total_profit": 136659.24
+    },
+    {
+      "price_multiplier": 0.908,
+      "price_index": 90.8,
+      "total_revenue": 202649.37,
+      "total_profit": 133896.43
+    },
+    {
+      "price_multiplier": 0.938,
+      "price_index": 93.8,
+      "total_revenue": 195598.92,
+      "total_profit": 131274.12
+    },
+    {
+      "price_multiplier": 0.969,
+      "price_index": 96.9,
+      "total_revenue": 189139.16,
+      "total_profit": 128786.44
+    },
+    {
+      "price_multiplier": 1.0,
+      "price_index": 100.0,
+      "total_revenue": 183202.05,
+      "total_profit": 126426.85
+    },
+    {
+      "price_multiplier": 1.031,
+      "price_index": 103.1,
+      "total_revenue": 177729.32,
+      "total_profit": 124188.57
+    },
+    {
+      "price_multiplier": 1.062,
+      "price_index": 106.2,
+      "total_revenue": 172670.78,
+      "total_profit": 122064.76
+    },
+    {
+      "price_multiplier": 1.092,
+      "price_index": 109.2,
+      "total_revenue": 167983.03,
+      "total_profit": 120048.7
+    },
+    {
+      "price_multiplier": 1.123,
+      "price_index": 112.3,
+      "total_revenue": 163628.35,
+      "total_profit": 118133.91
+    },
+    {
+      "price_multiplier": 1.154,
+      "price_index": 115.4,
+      "total_revenue": 159573.84,
+      "total_profit": 116314.19
+    },
+    {
+      "price_multiplier": 1.185,
+      "price_index": 118.5,
+      "total_revenue": 155790.66,
+      "total_profit": 114583.67
+    },
+    {
+      "price_multiplier": 1.215,
+      "price_index": 121.5,
+      "total_revenue": 152253.46,
+      "total_profit": 112936.8
+    },
+    {
+      "price_multiplier": 1.246,
+      "price_index": 124.6,
+      "total_revenue": 148939.87,
+      "total_profit": 111368.39
+    },
+    {
+      "price_multiplier": 1.277,
+      "price_index": 127.7,
+      "total_revenue": 145830.08,
+      "total_profit": 109873.58
+    },
+    {
+      "price_multiplier": 1.308,
+      "price_index": 130.8,
+      "total_revenue": 142906.49,
+      "total_profit": 108447.82
+    },
+    {
+      "price_multiplier": 1.338,
+      "price_index": 133.8,
+      "total_revenue": 140153.44,
+      "total_profit": 107086.89
+    },
+    {
+      "price_multiplier": 1.369,
+      "price_index": 136.9,
+      "total_revenue": 137556.9,
+      "total_profit": 105786.84
+    },
+    {
+      "price_multiplier": 1.4,
+      "price_index": 140.0,
+      "total_revenue": 135104.33,
+      "total_profit": 104544.0
+    },
+    {
+      "price_multiplier": 1.431,
+      "price_index": 143.1,
+      "total_revenue": 132784.46,
+      "total_profit": 103354.97
+    },
+    {
+      "price_multiplier": 1.462,
+      "price_index": 146.2,
+      "total_revenue": 130587.12,
+      "total_profit": 102216.57
+    },
+    {
+      "price_multiplier": 1.492,
+      "price_index": 149.2,
+      "total_revenue": 128503.15,
+      "total_profit": 101125.85
+    },
+    {
+      "price_multiplier": 1.523,
+      "price_index": 152.3,
+      "total_revenue": 126524.26,
+      "total_profit": 100080.07
+    },
+    {
+      "price_multiplier": 1.554,
+      "price_index": 155.4,
+      "total_revenue": 124642.91,
+      "total_profit": 99076.66
+    },
+    {
+      "price_multiplier": 1.585,
+      "price_index": 158.5,
+      "total_revenue": 122852.27,
+      "total_profit": 98113.26
+    },
+    {
+      "price_multiplier": 1.615,
+      "price_index": 161.5,
+      "total_revenue": 121146.11,
+      "total_profit": 97187.64
+    },
+    {
+      "price_multiplier": 1.646,
+      "price_index": 164.6,
+      "total_revenue": 119518.76,
+      "total_profit": 96297.74
+    },
+    {
+      "price_multiplier": 1.677,
+      "price_index": 167.7,
+      "total_revenue": 117965.02,
+      "total_profit": 95441.63
+    },
+    {
+      "price_multiplier": 1.708,
+      "price_index": 170.8,
+      "total_revenue": 116480.13,
+      "total_profit": 94617.51
+    },
+    {
+      "price_multiplier": 1.738,
+      "price_index": 173.8,
+      "total_revenue": 115059.73,
+      "total_profit": 93823.7
+    },
+    {
+      "price_multiplier": 1.769,
+      "price_index": 176.9,
+      "total_revenue": 113699.81,
+      "total_profit": 93058.64
+    },
+    {
+      "price_multiplier": 1.8,
+      "price_index": 180.0,
+      "total_revenue": 112396.69,
+      "total_profit": 92320.85
+    }
+  ],
+  "category_monthly": {
+    "Electronics": [
+      {
+        "month": "2021-01",
+        "revenue": 54940.93,
+        "profit": 36626.93
+      },
+      {
+        "month": "2021-02",
+        "revenue": 59627.12,
+        "profit": 39321.12
+      },
+      {
+        "month": "2021-03",
+        "revenue": 58896.34,
+        "profit": 38734.34
+      },
+      {
+        "month": "2021-04",
+        "revenue": 55649.73,
+        "profit": 36627.73
+      },
+      {
+        "month": "2021-05",
+        "revenue": 56094.65,
+        "profit": 35734.65
+      },
+      {
+        "month": "2021-06",
+        "revenue": 51689.93,
+        "profit": 34201.93
+      },
+      {
+        "month": "2021-07",
+        "revenue": 57413.67,
+        "profit": 37713.67
+      },
+      {
+        "month": "2021-08",
+        "revenue": 56938.14,
+        "profit": 37678.14
+      },
+      {
+        "month": "2021-09",
+        "revenue": 55507.68,
+        "profit": 36523.68
+      },
+      {
+        "month": "2021-10",
+        "revenue": 52948.05,
+        "profit": 35096.05
+      },
+      {
+        "month": "2021-11",
+        "revenue": 60082.64,
+        "profit": 40366.64
+      },
+      {
+        "month": "2021-12",
+        "revenue": 54313.87,
+        "profit": 35789.87
+      },
+      {
+        "month": "2022-01",
+        "revenue": 50992.32,
+        "profit": 34292.32
+      },
+      {
+        "month": "2022-02",
+        "revenue": 53412.44,
+        "profit": 35084.44
+      },
+      {
+        "month": "2022-03",
+        "revenue": 53943.74,
+        "profit": 35375.74
+      },
+      {
+        "month": "2022-04",
+        "revenue": 52601.31,
+        "profit": 34589.31
+      },
+      {
+        "month": "2022-05",
+        "revenue": 51594.8,
+        "profit": 33662.8
+      },
+      {
+        "month": "2022-06",
+        "revenue": 54290.16,
+        "profit": 35524.16
+      },
+      {
+        "month": "2022-07",
+        "revenue": 49673.99,
+        "profit": 33429.99
+      },
+      {
+        "month": "2022-08",
+        "revenue": 55157.48,
+        "profit": 37095.48
+      },
+      {
+        "month": "2022-09",
+        "revenue": 52045.86,
+        "profit": 34313.86
+      },
+      {
+        "month": "2022-10",
+        "revenue": 54074.61,
+        "profit": 35732.61
+      },
+      {
+        "month": "2022-11",
+        "revenue": 52479.71,
+        "profit": 35267.71
+      },
+      {
+        "month": "2022-12",
+        "revenue": 54035.85,
+        "profit": 35673.85
+      },
+      {
+        "month": "2023-01",
+        "revenue": 50865.01,
+        "profit": 34253.01
+      },
+      {
+        "month": "2023-02",
+        "revenue": 53872.4,
+        "profit": 36456.4
+      },
+      {
+        "month": "2023-03",
+        "revenue": 52245.83,
+        "profit": 35493.83
+      },
+      {
+        "month": "2023-04",
+        "revenue": 62181.9,
+        "profit": 41087.9
+      },
+      {
+        "month": "2023-05",
+        "revenue": 56633.76,
+        "profit": 38095.76
+      },
+      {
+        "month": "2023-06",
+        "revenue": 48594.32,
+        "profit": 32686.32
+      },
+      {
+        "month": "2023-07",
+        "revenue": 47841.61,
+        "profit": 31969.61
+      },
+      {
+        "month": "2023-08",
+        "revenue": 51837.42,
+        "profit": 35569.42
+      },
+      {
+        "month": "2023-09",
+        "revenue": 54003.99,
+        "profit": 36135.99
+      },
+      {
+        "month": "2023-10",
+        "revenue": 52528.78,
+        "profit": 36160.78
+      },
+      {
+        "month": "2023-11",
+        "revenue": 51037.05,
+        "profit": 34963.05
+      },
+      {
+        "month": "2023-12",
+        "revenue": 51348.09,
+        "profit": 35262.09
+      }
+    ],
+    "Apparel": [
+      {
+        "month": "2021-01",
+        "revenue": 58710.89,
+        "profit": 39582.89
+      },
+      {
+        "month": "2021-02",
+        "revenue": 54874.34,
+        "profit": 36749.34
+      },
+      {
+        "month": "2021-03",
+        "revenue": 57633.53,
+        "profit": 38900.53
+      },
+      {
+        "month": "2021-04",
+        "revenue": 60555.38,
+        "profit": 40026.38
+      },
+      {
+        "month": "2021-05",
+        "revenue": 61812.09,
+        "profit": 40489.09
+      },
+      {
+        "month": "2021-06",
+        "revenue": 51959.66,
+        "profit": 35065.66
+      },
+      {
+        "month": "2021-07",
+        "revenue": 53114.31,
+        "profit": 35680.31
+      },
+      {
+        "month": "2021-08",
+        "revenue": 53399.58,
+        "profit": 35286.58
+      },
+      {
+        "month": "2021-09",
+        "revenue": 62313.76,
+        "profit": 41364.76
+      },
+      {
+        "month": "2021-10",
+        "revenue": 58123.46,
+        "profit": 38508.46
+      },
+      {
+        "month": "2021-11",
+        "revenue": 50820.36,
+        "profit": 34695.36
+      },
+      {
+        "month": "2021-12",
+        "revenue": 54192.32,
+        "profit": 36842.32
+      },
+      {
+        "month": "2022-01",
+        "revenue": 58507.03,
+        "profit": 39439.03
+      },
+      {
+        "month": "2022-02",
+        "revenue": 56595.39,
+        "profit": 37863.39
+      },
+      {
+        "month": "2022-03",
+        "revenue": 56399.51,
+        "profit": 37976.51
+      },
+      {
+        "month": "2022-04",
+        "revenue": 62450.88,
+        "profit": 41518.88
+      },
+      {
+        "month": "2022-05",
+        "revenue": 58647.13,
+        "profit": 39152.13
+      },
+      {
+        "month": "2022-06",
+        "revenue": 51315.84,
+        "profit": 35045.84
+      },
+      {
+        "month": "2022-07",
+        "revenue": 49077.52,
+        "profit": 33562.52
+      },
+      {
+        "month": "2022-08",
+        "revenue": 49781.01,
+        "profit": 33472.01
+      },
+      {
+        "month": "2022-09",
+        "revenue": 52954.12,
+        "profit": 36310.12
+      },
+      {
+        "month": "2022-10",
+        "revenue": 50418.78,
+        "profit": 34950.78
+      },
+      {
+        "month": "2022-11",
+        "revenue": 54228.69,
+        "profit": 36853.69
+      },
+      {
+        "month": "2022-12",
+        "revenue": 52818.15,
+        "profit": 35535.15
+      },
+      {
+        "month": "2023-01",
+        "revenue": 63742.35,
+        "profit": 43077.35
+      },
+      {
+        "month": "2023-02",
+        "revenue": 61132.08,
+        "profit": 41035.08
+      },
+      {
+        "month": "2023-03",
+        "revenue": 48419.56,
+        "profit": 33436.56
+      },
+      {
+        "month": "2023-04",
+        "revenue": 52403.26,
+        "profit": 36152.26
+      },
+      {
+        "month": "2023-05",
+        "revenue": 52075.78,
+        "profit": 36215.78
+      },
+      {
+        "month": "2023-06",
+        "revenue": 54446.93,
+        "profit": 37475.93
+      },
+      {
+        "month": "2023-07",
+        "revenue": 52202.83,
+        "profit": 35297.83
+      },
+      {
+        "month": "2023-08",
+        "revenue": 49157.3,
+        "profit": 33118.3
+      },
+      {
+        "month": "2023-09",
+        "revenue": 60351.13,
+        "profit": 39463.13
+      },
+      {
+        "month": "2023-10",
+        "revenue": 46323.33,
+        "profit": 32278.33
+      },
+      {
+        "month": "2023-11",
+        "revenue": 51300.78,
+        "profit": 35753.78
+      },
+      {
+        "month": "2023-12",
+        "revenue": 53685.08,
+        "profit": 37020.08
+      }
+    ],
+    "Health": [
+      {
+        "month": "2021-01",
+        "revenue": 38530.45,
+        "profit": 27451.95
+      },
+      {
+        "month": "2021-02",
+        "revenue": 36970.3,
+        "profit": 26430.8
+      },
+      {
+        "month": "2021-03",
+        "revenue": 33852.38,
+        "profit": 24372.88
+      },
+      {
+        "month": "2021-04",
+        "revenue": 36416.17,
+        "profit": 25620.17
+      },
+      {
+        "month": "2021-05",
+        "revenue": 36398.72,
+        "profit": 26181.72
+      },
+      {
+        "month": "2021-06",
+        "revenue": 37277.28,
+        "profit": 26066.28
+      },
+      {
+        "month": "2021-07",
+        "revenue": 34744.74,
+        "profit": 25080.74
+      },
+      {
+        "month": "2021-08",
+        "revenue": 35116.49,
+        "profit": 25504.49
+      },
+      {
+        "month": "2021-09",
+        "revenue": 32510.04,
+        "profit": 23576.04
+      },
+      {
+        "month": "2021-10",
+        "revenue": 37741.59,
+        "profit": 27445.09
+      },
+      {
+        "month": "2021-11",
+        "revenue": 33667.81,
+        "profit": 23997.81
+      },
+      {
+        "month": "2021-12",
+        "revenue": 34562.89,
+        "profit": 24801.39
+      },
+      {
+        "month": "2022-01",
+        "revenue": 37157.99,
+        "profit": 27124.99
+      },
+      {
+        "month": "2022-02",
+        "revenue": 38511.47,
+        "profit": 27895.47
+      },
+      {
+        "month": "2022-03",
+        "revenue": 33414.35,
+        "profit": 24324.85
+      },
+      {
+        "month": "2022-04",
+        "revenue": 35911.4,
+        "profit": 26072.4
+      },
+      {
+        "month": "2022-05",
+        "revenue": 38179.95,
+        "profit": 27718.45
+      },
+      {
+        "month": "2022-06",
+        "revenue": 33212.03,
+        "profit": 24260.03
+      },
+      {
+        "month": "2022-07",
+        "revenue": 37553.32,
+        "profit": 27481.32
+      },
+      {
+        "month": "2022-08",
+        "revenue": 34170.47,
+        "profit": 24827.97
+      },
+      {
+        "month": "2022-09",
+        "revenue": 35999.35,
+        "profit": 26325.85
+      },
+      {
+        "month": "2022-10",
+        "revenue": 33781.76,
+        "profit": 24731.76
+      },
+      {
+        "month": "2022-11",
+        "revenue": 35977.69,
+        "profit": 26062.69
+      },
+      {
+        "month": "2022-12",
+        "revenue": 35414.45,
+        "profit": 26013.95
+      },
+      {
+        "month": "2023-01",
+        "revenue": 35964.45,
+        "profit": 26067.95
+      },
+      {
+        "month": "2023-02",
+        "revenue": 33744.31,
+        "profit": 24850.31
+      },
+      {
+        "month": "2023-03",
+        "revenue": 34840.02,
+        "profit": 25422.02
+      },
+      {
+        "month": "2023-04",
+        "revenue": 34121.11,
+        "profit": 25275.11
+      },
+      {
+        "month": "2023-05",
+        "revenue": 32637.38,
+        "profit": 23991.38
+      },
+      {
+        "month": "2023-06",
+        "revenue": 37491.01,
+        "profit": 27278.51
+      },
+      {
+        "month": "2023-07",
+        "revenue": 33594.09,
+        "profit": 24724.59
+      },
+      {
+        "month": "2023-08",
+        "revenue": 33651.19,
+        "profit": 24837.19
+      },
+      {
+        "month": "2023-09",
+        "revenue": 35623.21,
+        "profit": 26079.21
+      },
+      {
+        "month": "2023-10",
+        "revenue": 33151.75,
+        "profit": 24406.25
+      },
+      {
+        "month": "2023-11",
+        "revenue": 35624.58,
+        "profit": 26164.08
+      },
+      {
+        "month": "2023-12",
+        "revenue": 36246.72,
+        "profit": 26628.72
+      }
+    ],
+    "Home": [
+      {
+        "month": "2021-01",
+        "revenue": 42500.08,
+        "profit": 28880.08
+      },
+      {
+        "month": "2021-02",
+        "revenue": 40531.85,
+        "profit": 27992.85
+      },
+      {
+        "month": "2021-03",
+        "revenue": 37807.92,
+        "profit": 25554.92
+      },
+      {
+        "month": "2021-04",
+        "revenue": 34902.21,
+        "profit": 24579.21
+      },
+      {
+        "month": "2021-05",
+        "revenue": 38637.84,
+        "profit": 27013.84
+      },
+      {
+        "month": "2021-06",
+        "revenue": 38904.9,
+        "profit": 27047.9
+      },
+      {
+        "month": "2021-07",
+        "revenue": 37951.76,
+        "profit": 26130.76
+      },
+      {
+        "month": "2021-08",
+        "revenue": 37517.92,
+        "profit": 26054.92
+      },
+      {
+        "month": "2021-09",
+        "revenue": 37772.67,
+        "profit": 26586.67
+      },
+      {
+        "month": "2021-10",
+        "revenue": 36137.67,
+        "profit": 25478.67
+      },
+      {
+        "month": "2021-11",
+        "revenue": 39024.91,
+        "profit": 27465.91
+      },
+      {
+        "month": "2021-12",
+        "revenue": 37314.08,
+        "profit": 25826.08
+      },
+      {
+        "month": "2022-01",
+        "revenue": 36577.3,
+        "profit": 25362.3
+      },
+      {
+        "month": "2022-02",
+        "revenue": 35574.4,
+        "profit": 25117.4
+      },
+      {
+        "month": "2022-03",
+        "revenue": 42726.86,
+        "profit": 29924.86
+      },
+      {
+        "month": "2022-04",
+        "revenue": 35695.96,
+        "profit": 25261.96
+      },
+      {
+        "month": "2022-05",
+        "revenue": 35352.06,
+        "profit": 24397.06
+      },
+      {
+        "month": "2022-06",
+        "revenue": 40283.27,
+        "profit": 28290.27
+      },
+      {
+        "month": "2022-07",
+        "revenue": 38764.1,
+        "profit": 27366.1
+      },
+      {
+        "month": "2022-08",
+        "revenue": 42082.34,
+        "profit": 28959.34
+      },
+      {
+        "month": "2022-09",
+        "revenue": 39639.78,
+        "profit": 28221.78
+      },
+      {
+        "month": "2022-10",
+        "revenue": 38969.88,
+        "profit": 27906.88
+      },
+      {
+        "month": "2022-11",
+        "revenue": 38179.9,
+        "profit": 27122.9
+      },
+      {
+        "month": "2022-12",
+        "revenue": 33683.87,
+        "profit": 23654.87
+      },
+      {
+        "month": "2023-01",
+        "revenue": 34645.27,
+        "profit": 24784.27
+      },
+      {
+        "month": "2023-02",
+        "revenue": 33899.14,
+        "profit": 24301.14
+      },
+      {
+        "month": "2023-03",
+        "revenue": 38430.73,
+        "profit": 27350.73
+      },
+      {
+        "month": "2023-04",
+        "revenue": 40352.07,
+        "profit": 28164.07
+      },
+      {
+        "month": "2023-05",
+        "revenue": 34758.3,
+        "profit": 24448.3
+      },
+      {
+        "month": "2023-06",
+        "revenue": 37881.69,
+        "profit": 25870.69
+      },
+      {
+        "month": "2023-07",
+        "revenue": 36820.02,
+        "profit": 25999.02
+      },
+      {
+        "month": "2023-08",
+        "revenue": 37993.01,
+        "profit": 26029.01
+      },
+      {
+        "month": "2023-09",
+        "revenue": 35277.85,
+        "profit": 24828.85
+      },
+      {
+        "month": "2023-10",
+        "revenue": 34535.4,
+        "profit": 24701.4
+      },
+      {
+        "month": "2023-11",
+        "revenue": 37649.67,
+        "profit": 26990.67
+      },
+      {
+        "month": "2023-12",
+        "revenue": 37739.65,
+        "profit": 27009.65
+      }
+    ]
+  },
+  "price_scatter": [
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 72.76,
+      "units": 142,
+      "revenue": 10331.92,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.45,
+      "units": 278,
+      "revenue": 9855.1,
+      "month": "2021-03"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 46.82,
+      "units": 189,
+      "revenue": 8848.98,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 94.64,
+      "units": 110,
+      "revenue": 10410.4,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 25.35,
+      "units": 258,
+      "revenue": 6540.3,
+      "month": "2022-10"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 43.38,
+      "units": 222,
+      "revenue": 9630.36,
+      "month": "2023-06"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 39.58,
+      "units": 293,
+      "revenue": 11596.94,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 61.45,
+      "units": 160,
+      "revenue": 9832.0,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.31,
+      "units": 302,
+      "revenue": 10663.62,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 52.62,
+      "units": 214,
+      "revenue": 11260.68,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 47.21,
+      "units": 181,
+      "revenue": 8545.01,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 25.74,
+      "units": 319,
+      "revenue": 8211.06,
+      "month": "2022-05"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 45.59,
+      "units": 235,
+      "revenue": 10713.65,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 43.02,
+      "units": 144,
+      "revenue": 6194.88,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 21.78,
+      "units": 268,
+      "revenue": 5837.04,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 59.5,
+      "units": 224,
+      "revenue": 13328.0,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 40.57,
+      "units": 209,
+      "revenue": 8479.13,
+      "month": "2022-03"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 41.04,
+      "units": 142,
+      "revenue": 5827.68,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 147.91,
+      "units": 74,
+      "revenue": 10945.34,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 96.33,
+      "units": 95,
+      "revenue": 9151.35,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.46,
+      "units": 227,
+      "revenue": 6006.42,
+      "month": "2022-03"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 51.6,
+      "units": 252,
+      "revenue": 13003.2,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 87.06,
+      "units": 168,
+      "revenue": 14626.08,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 45.3,
+      "units": 181,
+      "revenue": 8199.3,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 26.59,
+      "units": 220,
+      "revenue": 5849.8,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 32.67,
+      "units": 386,
+      "revenue": 12610.62,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 151.69,
+      "units": 75,
+      "revenue": 11376.75,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 93.23,
+      "units": 126,
+      "revenue": 11746.98,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 133.17,
+      "units": 78,
+      "revenue": 10387.26,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 136.66,
+      "units": 94,
+      "revenue": 12846.04,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 21.18,
+      "units": 306,
+      "revenue": 6481.08,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 49.38,
+      "units": 272,
+      "revenue": 13431.36,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 70.81,
+      "units": 198,
+      "revenue": 14020.38,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 51.31,
+      "units": 212,
+      "revenue": 10877.72,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 37.76,
+      "units": 168,
+      "revenue": 6343.68,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 41.37,
+      "units": 169,
+      "revenue": 6991.53,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 48.31,
+      "units": 166,
+      "revenue": 8019.46,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 33.9,
+      "units": 221,
+      "revenue": 7491.9,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 89.83,
+      "units": 106,
+      "revenue": 9521.98,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 32.07,
+      "units": 156,
+      "revenue": 5002.92,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.43,
+      "units": 241,
+      "revenue": 8779.63,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 141.85,
+      "units": 103,
+      "revenue": 14610.55,
+      "month": "2023-04"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 47.51,
+      "units": 202,
+      "revenue": 9597.02,
+      "month": "2022-02"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 40.99,
+      "units": 224,
+      "revenue": 9181.76,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.99,
+      "units": 349,
+      "revenue": 7325.51,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 39.83,
+      "units": 188,
+      "revenue": 7488.04,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 71.95,
+      "units": 132,
+      "revenue": 9497.4,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 97.05,
+      "units": 106,
+      "revenue": 10287.3,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 28.45,
+      "units": 211,
+      "revenue": 6002.95,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 37.08,
+      "units": 220,
+      "revenue": 8157.6,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.64,
+      "units": 278,
+      "revenue": 4347.92,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 29.54,
+      "units": 216,
+      "revenue": 6380.64,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 25.24,
+      "units": 262,
+      "revenue": 6612.88,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 93.24,
+      "units": 85,
+      "revenue": 7925.4,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 139.29,
+      "units": 68,
+      "revenue": 9471.72,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 74.12,
+      "units": 136,
+      "revenue": 10080.32,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 94.31,
+      "units": 115,
+      "revenue": 10845.65,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 97.42,
+      "units": 125,
+      "revenue": 12177.5,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 41.99,
+      "units": 168,
+      "revenue": 7054.32,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 69.67,
+      "units": 138,
+      "revenue": 9614.46,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 16.1,
+      "units": 220,
+      "revenue": 3542.0,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 81.86,
+      "units": 186,
+      "revenue": 15225.96,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 40.06,
+      "units": 214,
+      "revenue": 8572.84,
+      "month": "2021-07"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 51.32,
+      "units": 214,
+      "revenue": 10982.48,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 60.2,
+      "units": 168,
+      "revenue": 10113.6,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 42.0,
+      "units": 194,
+      "revenue": 8148.0,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 27.82,
+      "units": 250,
+      "revenue": 6955.0,
+      "month": "2021-07"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 56.25,
+      "units": 202,
+      "revenue": 11362.5,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.88,
+      "units": 317,
+      "revenue": 5033.96,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 95.45,
+      "units": 118,
+      "revenue": 11263.1,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 28.99,
+      "units": 232,
+      "revenue": 6725.68,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.73,
+      "units": 357,
+      "revenue": 7400.61,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 41.21,
+      "units": 161,
+      "revenue": 6634.81,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 51.37,
+      "units": 249,
+      "revenue": 12791.13,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 51.75,
+      "units": 192,
+      "revenue": 9936.0,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 16.12,
+      "units": 198,
+      "revenue": 3191.76,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 91.32,
+      "units": 123,
+      "revenue": 11232.36,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 70.77,
+      "units": 156,
+      "revenue": 11040.12,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 47.4,
+      "units": 162,
+      "revenue": 7678.8,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 48.9,
+      "units": 319,
+      "revenue": 15599.1,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.93,
+      "units": 319,
+      "revenue": 5081.67,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.26,
+      "units": 225,
+      "revenue": 8158.5,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 90.39,
+      "units": 155,
+      "revenue": 14010.45,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.07,
+      "units": 220,
+      "revenue": 7935.4,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 87.29,
+      "units": 154,
+      "revenue": 13442.66,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 32.58,
+      "units": 170,
+      "revenue": 5538.6,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 35.39,
+      "units": 195,
+      "revenue": 6901.05,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 55.43,
+      "units": 193,
+      "revenue": 10697.99,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.46,
+      "units": 239,
+      "revenue": 6323.94,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 27.99,
+      "units": 221,
+      "revenue": 6185.79,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 57.34,
+      "units": 171,
+      "revenue": 9805.14,
+      "month": "2022-07"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 48.44,
+      "units": 215,
+      "revenue": 10414.6,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 96.25,
+      "units": 112,
+      "revenue": 10780.0,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 71.71,
+      "units": 139,
+      "revenue": 9967.69,
+      "month": "2022-03"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 66.28,
+      "units": 113,
+      "revenue": 7489.64,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 73.94,
+      "units": 143,
+      "revenue": 10573.42,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 40.77,
+      "units": 204,
+      "revenue": 8317.08,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 79.52,
+      "units": 208,
+      "revenue": 16540.16,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 36.38,
+      "units": 180,
+      "revenue": 6548.4,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 128.77,
+      "units": 98,
+      "revenue": 12619.46,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.03,
+      "units": 272,
+      "revenue": 9528.16,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 41.65,
+      "units": 222,
+      "revenue": 9246.3,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.89,
+      "units": 236,
+      "revenue": 8470.04,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 75.69,
+      "units": 144,
+      "revenue": 10899.36,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 96.08,
+      "units": 106,
+      "revenue": 10184.48,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 77.59,
+      "units": 105,
+      "revenue": 8146.95,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 80.4,
+      "units": 160,
+      "revenue": 12864.0,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 58.74,
+      "units": 175,
+      "revenue": 10279.5,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 56.72,
+      "units": 215,
+      "revenue": 12194.8,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 28.75,
+      "units": 208,
+      "revenue": 5980.0,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 131.04,
+      "units": 101,
+      "revenue": 13235.04,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.38,
+      "units": 268,
+      "revenue": 7069.84,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 41.77,
+      "units": 175,
+      "revenue": 7309.75,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 41.21,
+      "units": 157,
+      "revenue": 6469.97,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.59,
+      "units": 336,
+      "revenue": 5238.24,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 69.42,
+      "units": 151,
+      "revenue": 10482.42,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 52.03,
+      "units": 221,
+      "revenue": 11498.63,
+      "month": "2022-06"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 41.01,
+      "units": 277,
+      "revenue": 11359.77,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 93.95,
+      "units": 99,
+      "revenue": 9301.05,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 76.56,
+      "units": 177,
+      "revenue": 13551.12,
+      "month": "2023-07"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 49.93,
+      "units": 193,
+      "revenue": 9636.49,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.69,
+      "units": 276,
+      "revenue": 5710.44,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 41.28,
+      "units": 146,
+      "revenue": 6026.88,
+      "month": "2021-11"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 46.15,
+      "units": 234,
+      "revenue": 10799.1,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.21,
+      "units": 230,
+      "revenue": 8328.3,
+      "month": "2021-07"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 50.18,
+      "units": 210,
+      "revenue": 10537.8,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 52.96,
+      "units": 222,
+      "revenue": 11757.12,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 28.56,
+      "units": 221,
+      "revenue": 6311.76,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 83.43,
+      "units": 115,
+      "revenue": 9594.45,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.81,
+      "units": 188,
+      "revenue": 5040.28,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 29.91,
+      "units": 163,
+      "revenue": 4875.33,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 21.24,
+      "units": 264,
+      "revenue": 5607.36,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 53.45,
+      "units": 266,
+      "revenue": 14217.7,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 36.05,
+      "units": 175,
+      "revenue": 6308.75,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 70.89,
+      "units": 157,
+      "revenue": 11129.73,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 46.32,
+      "units": 186,
+      "revenue": 8615.52,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 139.7,
+      "units": 92,
+      "revenue": 12852.4,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 81.59,
+      "units": 181,
+      "revenue": 14767.79,
+      "month": "2021-07"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 56.07,
+      "units": 179,
+      "revenue": 10036.53,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 63.82,
+      "units": 134,
+      "revenue": 8551.88,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 62.67,
+      "units": 167,
+      "revenue": 10465.89,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 93.36,
+      "units": 98,
+      "revenue": 9149.28,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 134.47,
+      "units": 69,
+      "revenue": 9278.43,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 32.82,
+      "units": 196,
+      "revenue": 6432.72,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 53.36,
+      "units": 267,
+      "revenue": 14247.12,
+      "month": "2023-12"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 46.97,
+      "units": 222,
+      "revenue": 10427.34,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 129.46,
+      "units": 97,
+      "revenue": 12557.62,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 43.08,
+      "units": 126,
+      "revenue": 5428.08,
+      "month": "2023-09"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 49.05,
+      "units": 160,
+      "revenue": 7848.0,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 52.52,
+      "units": 221,
+      "revenue": 11606.92,
+      "month": "2022-03"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.7,
+      "units": 275,
+      "revenue": 7342.5,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 69.52,
+      "units": 158,
+      "revenue": 10984.16,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 16.1,
+      "units": 280,
+      "revenue": 4508.0,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 85.11,
+      "units": 152,
+      "revenue": 12936.72,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 35.04,
+      "units": 200,
+      "revenue": 7008.0,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 150.22,
+      "units": 87,
+      "revenue": 13069.14,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 35.69,
+      "units": 204,
+      "revenue": 7280.76,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.1,
+      "units": 281,
+      "revenue": 10144.1,
+      "month": "2022-03"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 21.88,
+      "units": 334,
+      "revenue": 7307.92,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 128.83,
+      "units": 103,
+      "revenue": 13269.49,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 40.44,
+      "units": 220,
+      "revenue": 8896.8,
+      "month": "2021-11"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 47.76,
+      "units": 182,
+      "revenue": 8692.32,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 29.95,
+      "units": 171,
+      "revenue": 5121.45,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 91.71,
+      "units": 120,
+      "revenue": 11005.2,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 93.27,
+      "units": 105,
+      "revenue": 9793.35,
+      "month": "2022-02"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 157.6,
+      "units": 74,
+      "revenue": 11662.4,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 151.01,
+      "units": 64,
+      "revenue": 9664.64,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 42.36,
+      "units": 165,
+      "revenue": 6989.4,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.65,
+      "units": 215,
+      "revenue": 7879.75,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 82.58,
+      "units": 156,
+      "revenue": 12882.48,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 59.97,
+      "units": 208,
+      "revenue": 12473.76,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 53.8,
+      "units": 229,
+      "revenue": 12320.2,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 94.19,
+      "units": 103,
+      "revenue": 9701.57,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 32.05,
+      "units": 164,
+      "revenue": 5256.2,
+      "month": "2023-08"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 48.67,
+      "units": 180,
+      "revenue": 8760.6,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 89.61,
+      "units": 143,
+      "revenue": 12814.23,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.12,
+      "units": 303,
+      "revenue": 4581.36,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 83.0,
+      "units": 171,
+      "revenue": 14193.0,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 91.32,
+      "units": 129,
+      "revenue": 11780.28,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 46.38,
+      "units": 175,
+      "revenue": 8116.5,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 152.66,
+      "units": 76,
+      "revenue": 11602.16,
+      "month": "2022-02"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 62.61,
+      "units": 210,
+      "revenue": 13148.1,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 30.15,
+      "units": 199,
+      "revenue": 5999.85,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 23.61,
+      "units": 396,
+      "revenue": 9349.56,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 25.18,
+      "units": 239,
+      "revenue": 6018.02,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 22.8,
+      "units": 298,
+      "revenue": 6794.4,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 40.75,
+      "units": 135,
+      "revenue": 5501.25,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 150.02,
+      "units": 74,
+      "revenue": 11101.48,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 72.72,
+      "units": 148,
+      "revenue": 10762.56,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 25.22,
+      "units": 249,
+      "revenue": 6279.78,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 54.85,
+      "units": 212,
+      "revenue": 11628.2,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 59.3,
+      "units": 155,
+      "revenue": 9191.5,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.92,
+      "units": 296,
+      "revenue": 6192.32,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 137.86,
+      "units": 80,
+      "revenue": 11028.8,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 84.9,
+      "units": 150,
+      "revenue": 12735.0,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 29.94,
+      "units": 183,
+      "revenue": 5479.02,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 62.56,
+      "units": 146,
+      "revenue": 9133.76,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 75.29,
+      "units": 124,
+      "revenue": 9335.96,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 41.88,
+      "units": 163,
+      "revenue": 6826.44,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 29.68,
+      "units": 177,
+      "revenue": 5253.36,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 75.41,
+      "units": 139,
+      "revenue": 10481.99,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 30.13,
+      "units": 185,
+      "revenue": 5574.05,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 37.27,
+      "units": 214,
+      "revenue": 7975.78,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.85,
+      "units": 329,
+      "revenue": 5214.65,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 43.8,
+      "units": 152,
+      "revenue": 6657.6,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 133.42,
+      "units": 98,
+      "revenue": 13075.16,
+      "month": "2021-07"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 29.76,
+      "units": 214,
+      "revenue": 6368.64,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 83.12,
+      "units": 162,
+      "revenue": 13465.44,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 41.62,
+      "units": 156,
+      "revenue": 6492.72,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 52.29,
+      "units": 216,
+      "revenue": 11294.64,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 42.66,
+      "units": 170,
+      "revenue": 7252.2,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 80.34,
+      "units": 183,
+      "revenue": 14702.22,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 41.93,
+      "units": 190,
+      "revenue": 7966.7,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 35.02,
+      "units": 164,
+      "revenue": 5743.28,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 47.35,
+      "units": 157,
+      "revenue": 7433.95,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 13.38,
+      "units": 453,
+      "revenue": 6061.14,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 35.81,
+      "units": 190,
+      "revenue": 6803.9,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 94.62,
+      "units": 112,
+      "revenue": 10597.44,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 45.78,
+      "units": 144,
+      "revenue": 6592.32,
+      "month": "2022-02"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 139.23,
+      "units": 93,
+      "revenue": 12948.39,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 86.52,
+      "units": 167,
+      "revenue": 14448.84,
+      "month": "2023-05"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 47.74,
+      "units": 225,
+      "revenue": 10741.5,
+      "month": "2021-08"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 38.59,
+      "units": 292,
+      "revenue": 11268.28,
+      "month": "2021-07"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 35.84,
+      "units": 247,
+      "revenue": 8852.48,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 53.37,
+      "units": 211,
+      "revenue": 11261.07,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 36.56,
+      "units": 178,
+      "revenue": 6507.68,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 40.59,
+      "units": 158,
+      "revenue": 6413.22,
+      "month": "2022-06"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 49.41,
+      "units": 147,
+      "revenue": 7263.27,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 84.66,
+      "units": 169,
+      "revenue": 14307.54,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 69.27,
+      "units": 163,
+      "revenue": 11291.01,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 92.09,
+      "units": 108,
+      "revenue": 9945.72,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 63.38,
+      "units": 117,
+      "revenue": 7415.46,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 157.59,
+      "units": 67,
+      "revenue": 10558.53,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 35.94,
+      "units": 184,
+      "revenue": 6612.96,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 25.43,
+      "units": 226,
+      "revenue": 5747.18,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 37.78,
+      "units": 257,
+      "revenue": 9709.46,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.46,
+      "units": 216,
+      "revenue": 5715.36,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 65.29,
+      "units": 165,
+      "revenue": 10772.85,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.3,
+      "units": 351,
+      "revenue": 5370.3,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 28.8,
+      "units": 234,
+      "revenue": 6739.2,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 41.43,
+      "units": 177,
+      "revenue": 7333.11,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 55.64,
+      "units": 221,
+      "revenue": 12296.44,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 30.82,
+      "units": 163,
+      "revenue": 5023.66,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.13,
+      "units": 324,
+      "revenue": 4902.12,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.62,
+      "units": 191,
+      "revenue": 5084.42,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 41.15,
+      "units": 172,
+      "revenue": 7077.8,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 42.09,
+      "units": 161,
+      "revenue": 6776.49,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 19.0,
+      "units": 325,
+      "revenue": 6175.0,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 40.73,
+      "units": 217,
+      "revenue": 8838.41,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 83.6,
+      "units": 162,
+      "revenue": 13543.2,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 72.05,
+      "units": 206,
+      "revenue": 14842.3,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.5,
+      "units": 349,
+      "revenue": 7154.5,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.17,
+      "units": 265,
+      "revenue": 6935.05,
+      "month": "2022-02"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 159.13,
+      "units": 74,
+      "revenue": 11775.62,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 58.93,
+      "units": 147,
+      "revenue": 8662.71,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.09,
+      "units": 305,
+      "revenue": 11007.45,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.61,
+      "units": 348,
+      "revenue": 5432.28,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 32.13,
+      "units": 170,
+      "revenue": 5462.1,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 143.55,
+      "units": 67,
+      "revenue": 9617.85,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 52.73,
+      "units": 259,
+      "revenue": 13657.07,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 60.7,
+      "units": 197,
+      "revenue": 11957.9,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 73.6,
+      "units": 130,
+      "revenue": 9568.0,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 19.16,
+      "units": 304,
+      "revenue": 5824.64,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 81.74,
+      "units": 189,
+      "revenue": 15448.86,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 59.71,
+      "units": 154,
+      "revenue": 9195.34,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 86.17,
+      "units": 159,
+      "revenue": 13701.03,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 55.26,
+      "units": 192,
+      "revenue": 10609.92,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 42.2,
+      "units": 156,
+      "revenue": 6583.2,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 47.45,
+      "units": 168,
+      "revenue": 7971.6,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 50.04,
+      "units": 251,
+      "revenue": 12560.04,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 95.83,
+      "units": 76,
+      "revenue": 7283.08,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 93.59,
+      "units": 101,
+      "revenue": 9452.59,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 21.46,
+      "units": 318,
+      "revenue": 6824.28,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 42.99,
+      "units": 153,
+      "revenue": 6577.47,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 30.41,
+      "units": 260,
+      "revenue": 7906.6,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 158.95,
+      "units": 67,
+      "revenue": 10649.65,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.7,
+      "units": 338,
+      "revenue": 6996.6,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 82.79,
+      "units": 151,
+      "revenue": 12501.29,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 82.35,
+      "units": 107,
+      "revenue": 8811.45,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.84,
+      "units": 230,
+      "revenue": 8473.2,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 52.18,
+      "units": 202,
+      "revenue": 10540.36,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 40.18,
+      "units": 182,
+      "revenue": 7312.76,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 50.48,
+      "units": 280,
+      "revenue": 14134.4,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 160.8,
+      "units": 73,
+      "revenue": 11738.4,
+      "month": "2023-02"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 45.25,
+      "units": 218,
+      "revenue": 9864.5,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.61,
+      "units": 326,
+      "revenue": 6718.86,
+      "month": "2022-02"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 78.09,
+      "units": 194,
+      "revenue": 15149.46,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 132.57,
+      "units": 94,
+      "revenue": 12461.58,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 57.52,
+      "units": 196,
+      "revenue": 11273.92,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 40.91,
+      "units": 178,
+      "revenue": 7281.98,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 93.99,
+      "units": 97,
+      "revenue": 9117.03,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 133.64,
+      "units": 79,
+      "revenue": 10557.56,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 113.51,
+      "units": 108,
+      "revenue": 12259.08,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 90.87,
+      "units": 114,
+      "revenue": 10359.18,
+      "month": "2022-03"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.68,
+      "units": 265,
+      "revenue": 9455.2,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 56.08,
+      "units": 233,
+      "revenue": 13066.64,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 81.56,
+      "units": 172,
+      "revenue": 14028.32,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 39.5,
+      "units": 261,
+      "revenue": 10309.5,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 70.93,
+      "units": 163,
+      "revenue": 11561.59,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.05,
+      "units": 382,
+      "revenue": 5749.1,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 51.76,
+      "units": 260,
+      "revenue": 13457.6,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 157.94,
+      "units": 58,
+      "revenue": 9160.52,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 131.56,
+      "units": 105,
+      "revenue": 13813.8,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 55.92,
+      "units": 216,
+      "revenue": 12078.72,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 64.58,
+      "units": 191,
+      "revenue": 12334.78,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 74.01,
+      "units": 130,
+      "revenue": 9621.3,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 158.98,
+      "units": 64,
+      "revenue": 10174.72,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 44.77,
+      "units": 155,
+      "revenue": 6939.35,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 60.43,
+      "units": 174,
+      "revenue": 10514.82,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 18.79,
+      "units": 389,
+      "revenue": 7309.31,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.42,
+      "units": 321,
+      "revenue": 6554.82,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 28.51,
+      "units": 195,
+      "revenue": 5559.45,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.19,
+      "units": 267,
+      "revenue": 4055.73,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 158.66,
+      "units": 69,
+      "revenue": 10947.54,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 32.47,
+      "units": 162,
+      "revenue": 5260.14,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 37.35,
+      "units": 243,
+      "revenue": 9076.05,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 37.11,
+      "units": 213,
+      "revenue": 7904.43,
+      "month": "2022-11"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 48.21,
+      "units": 236,
+      "revenue": 11377.56,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 153.62,
+      "units": 78,
+      "revenue": 11982.36,
+      "month": "2021-10"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 80.14,
+      "units": 212,
+      "revenue": 16989.68,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 48.65,
+      "units": 159,
+      "revenue": 7735.35,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 93.61,
+      "units": 106,
+      "revenue": 9922.66,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 42.21,
+      "units": 182,
+      "revenue": 7682.22,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 31.69,
+      "units": 184,
+      "revenue": 5830.96,
+      "month": "2023-03"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 16.47,
+      "units": 221,
+      "revenue": 3639.87,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 63.56,
+      "units": 247,
+      "revenue": 15699.32,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 42.19,
+      "units": 170,
+      "revenue": 7172.3,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 18.08,
+      "units": 368,
+      "revenue": 6653.44,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 42.54,
+      "units": 157,
+      "revenue": 6678.78,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.73,
+      "units": 332,
+      "revenue": 5222.36,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 50.34,
+      "units": 217,
+      "revenue": 10923.78,
+      "month": "2021-02"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 65.4,
+      "units": 120,
+      "revenue": 7848.0,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.85,
+      "units": 243,
+      "revenue": 8711.55,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 39.31,
+      "units": 204,
+      "revenue": 8019.24,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 41.57,
+      "units": 209,
+      "revenue": 8688.13,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 60.43,
+      "units": 140,
+      "revenue": 8460.2,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 136.29,
+      "units": 99,
+      "revenue": 13492.71,
+      "month": "2022-05"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 37.86,
+      "units": 164,
+      "revenue": 6209.04,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 40.51,
+      "units": 155,
+      "revenue": 6279.05,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 90.77,
+      "units": 147,
+      "revenue": 13343.19,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 46.33,
+      "units": 159,
+      "revenue": 7366.47,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 21.31,
+      "units": 286,
+      "revenue": 6094.66,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Protein Powder 5lb",
+      "category": "Health",
+      "price": 50.48,
+      "units": 237,
+      "revenue": 11963.76,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 47.54,
+      "units": 174,
+      "revenue": 8271.96,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.57,
+      "units": 259,
+      "revenue": 4032.63,
+      "month": "2022-03"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 37.72,
+      "units": 222,
+      "revenue": 8373.84,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 43.82,
+      "units": 194,
+      "revenue": 8501.08,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 138.45,
+      "units": 87,
+      "revenue": 12045.15,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 137.43,
+      "units": 79,
+      "revenue": 10856.97,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 20.95,
+      "units": 307,
+      "revenue": 6431.65,
+      "month": "2023-04"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 36.71,
+      "units": 204,
+      "revenue": 7488.84,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 83.01,
+      "units": 166,
+      "revenue": 13779.66,
+      "month": "2022-08"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 62.38,
+      "units": 132,
+      "revenue": 8234.16,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Air Purifier Compact",
+      "category": "Home",
+      "price": 90.98,
+      "units": 115,
+      "revenue": 10462.7,
+      "month": "2021-09"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 31.28,
+      "units": 434,
+      "revenue": 13575.52,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 29.5,
+      "units": 249,
+      "revenue": 7345.5,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 81.5,
+      "units": 186,
+      "revenue": 15159.0,
+      "month": "2022-01"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.86,
+      "units": 268,
+      "revenue": 9610.48,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 63.36,
+      "units": 177,
+      "revenue": 11214.72,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 83.12,
+      "units": 192,
+      "revenue": 15959.04,
+      "month": "2023-02"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 14.81,
+      "units": 312,
+      "revenue": 4620.72,
+      "month": "2023-08"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 63.74,
+      "units": 128,
+      "revenue": 8158.72,
+      "month": "2023-02"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 47.32,
+      "units": 240,
+      "revenue": 11356.8,
+      "month": "2021-03"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 39.25,
+      "units": 149,
+      "revenue": 5848.25,
+      "month": "2023-09"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 56.47,
+      "units": 201,
+      "revenue": 11350.47,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.71,
+      "units": 229,
+      "revenue": 8177.59,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.9,
+      "units": 196,
+      "revenue": 5272.4,
+      "month": "2023-10"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 155.91,
+      "units": 72,
+      "revenue": 11225.52,
+      "month": "2022-09"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 61.67,
+      "units": 184,
+      "revenue": 11347.28,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 136.43,
+      "units": 89,
+      "revenue": 12142.27,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 30.67,
+      "units": 186,
+      "revenue": 5704.62,
+      "month": "2023-07"
+    },
+    {
+      "sku": "Denim Jeans Slim",
+      "category": "Apparel",
+      "price": 74.08,
+      "units": 139,
+      "revenue": 10297.12,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 156.36,
+      "units": 70,
+      "revenue": 10945.2,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Mechanical Keyboard ",
+      "category": "Electronics",
+      "price": 128.98,
+      "units": 96,
+      "revenue": 12382.08,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Vitamin D3 Gummies",
+      "category": "Health",
+      "price": 19.89,
+      "units": 335,
+      "revenue": 6663.15,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Webcam 1080p HD",
+      "category": "Electronics",
+      "price": 63.96,
+      "units": 118,
+      "revenue": 7547.28,
+      "month": "2023-06"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.42,
+      "units": 304,
+      "revenue": 4687.68,
+      "month": "2021-08"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 46.93,
+      "units": 181,
+      "revenue": 8494.33,
+      "month": "2022-03"
+    },
+    {
+      "sku": "USB-C Hub 7-Port",
+      "category": "Electronics",
+      "price": 47.82,
+      "units": 184,
+      "revenue": 8798.88,
+      "month": "2022-10"
+    },
+    {
+      "sku": "Scented Candle 3-Pac",
+      "category": "Home",
+      "price": 29.02,
+      "units": 221,
+      "revenue": 6413.42,
+      "month": "2021-12"
+    },
+    {
+      "sku": "Yoga Pants W",
+      "category": "Apparel",
+      "price": 50.29,
+      "units": 263,
+      "revenue": 13226.27,
+      "month": "2021-07"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 160.78,
+      "units": 69,
+      "revenue": 11093.82,
+      "month": "2023-05"
+    },
+    {
+      "sku": "Wireless Earbuds Pro",
+      "category": "Electronics",
+      "price": 81.53,
+      "units": 183,
+      "revenue": 14919.99,
+      "month": "2022-06"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 47.11,
+      "units": 160,
+      "revenue": 7537.6,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 37.86,
+      "units": 254,
+      "revenue": 9616.44,
+      "month": "2023-11"
+    },
+    {
+      "sku": "Puffer Jacket M",
+      "category": "Apparel",
+      "price": 148.15,
+      "units": 73,
+      "revenue": 10814.95,
+      "month": "2021-04"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 26.09,
+      "units": 232,
+      "revenue": 6052.88,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 45.43,
+      "units": 192,
+      "revenue": 8722.56,
+      "month": "2021-06"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 92.31,
+      "units": 118,
+      "revenue": 10892.58,
+      "month": "2021-11"
+    },
+    {
+      "sku": "Stainless Water Bott",
+      "category": "Home",
+      "price": 37.88,
+      "units": 184,
+      "revenue": 6969.92,
+      "month": "2023-12"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 34.52,
+      "units": 197,
+      "revenue": 6800.44,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Resistance Bands Set",
+      "category": "Health",
+      "price": 24.96,
+      "units": 291,
+      "revenue": 7263.36,
+      "month": "2021-05"
+    },
+    {
+      "sku": "Laptop Stand Aluminu",
+      "category": "Electronics",
+      "price": 42.5,
+      "units": 201,
+      "revenue": 8542.5,
+      "month": "2022-11"
+    },
+    {
+      "sku": "Running Shoes M",
+      "category": "Apparel",
+      "price": 92.39,
+      "units": 153,
+      "revenue": 14135.67,
+      "month": "2021-01"
+    },
+    {
+      "sku": "Cotton Crew Tee 3-Pa",
+      "category": "Apparel",
+      "price": 35.36,
+      "units": 261,
+      "revenue": 9228.96,
+      "month": "2022-02"
+    },
+    {
+      "sku": "Throw Blanket Sherpa",
+      "category": "Home",
+      "price": 46.61,
+      "units": 140,
+      "revenue": 6525.4,
+      "month": "2022-12"
+    },
+    {
+      "sku": "Shaker Bottle 28oz",
+      "category": "Health",
+      "price": 15.65,
+      "units": 305,
+      "revenue": 4773.25,
+      "month": "2023-01"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 30.53,
+      "units": 202,
+      "revenue": 6167.06,
+      "month": "2022-07"
+    },
+    {
+      "sku": "Foam Roller 36in",
+      "category": "Health",
+      "price": 31.1,
+      "units": 179,
+      "revenue": 5566.9,
+      "month": "2022-04"
+    },
+    {
+      "sku": "Bamboo Cutting Board",
+      "category": "Home",
+      "price": 42.26,
+      "units": 174,
+      "revenue": 7353.24,
+      "month": "2022-11"
+    }
+  ],
+  "summary": {
+    "total_skus": 20,
+    "categories": [
+      "Electronics",
+      "Apparel",
+      "Health",
+      "Home"
+    ],
+    "inelastic_count": 1,
+    "elastic_count": 14,
+    "highly_elastic_count": 5,
+    "avg_elasticity": -2.054,
+    "total_current_monthly_revenue": 181878.28,
+    "total_rev_optimized_revenue": 275468.44,
+    "total_current_monthly_profit": 125098.81,
+    "total_profit_optimized_profit": 168221.29,
+    "portfolio_rev_lift_pct": 51.5,
+    "portfolio_profit_lift_pct": 34.5,
+    "max_rev_price_index": 60.0,
+    "max_profit_price_index": 60.0,
+    "scope_note": "This pricing model covers 20 retail SKUs representing one product sub-portfolio. Monthly SKU revenue (~$181,878) is a subset of total company revenue and does NOT directly map to the channel forecast model ($500K\u2013$700K/month), which reflects company-wide sales across all product lines, channels, and markets. The two models are complementary but independent analytical views."
+  }
+}
